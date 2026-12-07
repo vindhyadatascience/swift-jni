@@ -18,6 +18,7 @@ if useSwiftJavaJNICore {
 
 let package = Package(
     name: "swift-jni",
+    platforms: [.iOS(.v16), .macOS(.v13), .tvOS(.v16), .watchOS(.v9), .macCatalyst(.v16)],
     products: [
         .library(name: "SwiftJNI", type: .dynamic, targets: ["SwiftJNI"]),
     ],
